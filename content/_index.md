@@ -3,10 +3,6 @@ title: "Environmental Seismology @ UC Davis"
 description: "Environmental Seismology at UC Davis, part of Amanda Thomas' Observational Seismology Group studies debris flows, outburst floods, and other slope hazards using seismic observations."
 ---
 
-{{< notice >}}
-Interested in our research? I am recruiting graduate students. Email Katie for open opportunities. <a href="mailto:kmbiegel@ucdavis.edu"><i class="fas fa-envelope"></i></a>
-{{< /notice >}}
-
 # Natural Hazard Science for a Changing World.
 
 {{< figure

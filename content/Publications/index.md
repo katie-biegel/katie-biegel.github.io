@@ -16,7 +16,7 @@ math:
 
 # Journal Articles
 
-1. **Biegel, K.M.**, Collins, E.A., Allstadt, K.E., Conner, A.E., Thomas, A.M., Thelen, W., Iezzi, A.E., Beason, S., and C. Todd, 2026, Seismic evidence of the transition from debris flow to hyperconcentrated flow at Mount Rainier, USA, *Seismological Research Letters*, doi: [10.1785/0220260021](https://doi.org/10.1785/0220260021). <a href="/papers/Biegel_2026_SRL.pdf" target="_blank" title="Download PDF">
+1. **Biegel, K.M.**, Collins, E.A., Allstadt, K.E., Conner, A.E., Thomas, A.M., Thelen, W., Iezzi, A.E., Beason, S., and C. Todd, 2026, Seismic evidence of the transition from debris flow to hyperconcentrated flow at Mount Rainier, USA, *Seismological Research Letters*, doi: [10.1785/0220260021](https://doi.org/10.1785/0220260021). <a href="/papers/Biegel_2026_SRL.pdf" target="_blank" title="Download PDF"> 
   <img src="/images/pdf.svg" alt="PDF" width="18" style="vertical-align:text-bottom; margin-left:0.3em;">
 </a>
 1. Conner, A.E., Thomas, A.M., Allstadt, K.E., Thelen, W.A., Collins, E., Farin, M., Stephenson, W.J., Iezzi, A.M., and **K.M. Biegel**, 2026, Quantifying Seismic Properties of a River Channel at Mount Rainier for Use in Debris Flow Monitoring and Analysis, *Seismological Research Letters*, doi: 

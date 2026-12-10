@@ -13,7 +13,6 @@ math:
   enable: true
 ---
 
-
 # Principal Investigator
 
 <div style="display: flex;">

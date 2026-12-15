@@ -3,9 +3,9 @@ title: "Environmental Seismology @ UC Davis"
 description: "Environmental Seismology at UC Davis, part of Amanda Thomas' Observational Seismology Group studies debris flows, outburst floods, and other slope hazards using seismic observations."
 ---
 
-{{< notice >}}
+<!-- {{< notice >}}
 Interested in our research? I am recruiting graduate students. Email Katie for open opportunities. <a href="mailto:kmbiegel@ucdavis.edu"><i class="fas fa-envelope"></i></a>
-{{< /notice >}}
+{{< /notice >}} -->
 
 # Natural Hazard Science for a Changing World.
 
@@ -29,7 +29,7 @@ Starting in Summer 2027, our research group will be moving to the
 <a href="https://science.ucalgary.ca/earth" 
    target="_blank" 
    rel="noopener noreferrer">Department of Earth, Energy, and Environment</a> 
-at the University of Calgary. <b>I am recruiting graduate students to start in Fall 2027 at the University of Calgary.</b>
+at the University of Calgary. 
 </p>
 
 # Current Research Topics
@@ -38,10 +38,9 @@ at the University of Calgary. <b>I am recruiting graduate students to start in F
 - Rockfall, Retreating Permafrost, and Climate-related Slope Weathering in the Canadian Arctic
 - Earthquakes, Aftershocks, and Earthquake-Triggered Hazards in Yukon and Alaska
 
-<!---# News
+# News
 
-- New paper in *GRL*
-- Recruiting graduate students -->
+- We have a new paper, *Seismic Evidence of the Transition from Debris Flow to Hyperconcentrated Flow at Mount Rainier, USA* out in SRL. You can find that paper [here](https://doi.org/10.1785/0220260021).
 
 # Contact
 

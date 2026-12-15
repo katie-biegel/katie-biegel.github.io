@@ -30,7 +30,7 @@ Our paper characterizing seismic channel properties in Tahoma Creek can be found
 <figure>
   <img src="images/3_spectrograms.png" alt="Spectrograms of a debris flow in Tahoma Creek, Mount Rainier" width="700">
   <figcaption>
-    Frequency characteristics of a debris flow in Tahoma Creek, Mount Rainier as it moves from (a and d) debris flow transport to (b and e) debris flow deposition and finally (c and f) hyperconcentrated flow. Taken from Biegel et al., 2026, SRL, in review.
+    Frequency characteristics of a debris flow in Tahoma Creek, Mount Rainier as it moves from (a and d) debris flow transport to (b and e) debris flow deposition and finally (c and f) hyperconcentrated flow. From: <a href="https://doi.org/10.1785/0220260021" target="_blank" title="URL Link">Biegel et al., 2026, SRL</a>.
   </figcaption>
 </figure>
 

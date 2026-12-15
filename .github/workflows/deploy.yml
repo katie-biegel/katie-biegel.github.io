@@ -39,7 +39,11 @@ jobs:
         uses: actions/configure-pages@v6
 
       - name: Install Dart Sass
-        run: npm install -g sass
+        run: |
+          curl -L -o dart-sass.tar.gz \
+            https://github.com/sass/dart-sass/releases/download/1.93.2/dart-sass-1.93.2-linux-x64.tar.gz
+          tar -xzf dart-sass.tar.gz
+          echo "$PWD/dart-sass" >> "$GITHUB_PATH"
 
       - name: Verify Sass
         run: sass --version

@@ -39,11 +39,11 @@ jobs:
         uses: actions/configure-pages@v6
 
       - name: Install Dart Sass
-	run: npm install -g sass
+        run: npm install -g sass
 
       - name: Verify Sass
-	run: sass --version
-      
+        run: sass --version
+
       - name: Build with Hugo
         env:
           HUGO_ENVIRONMENT: production

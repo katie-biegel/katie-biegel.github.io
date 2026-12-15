@@ -4,11 +4,8 @@ description: "Environmental Seismology at UC Davis, part of Amanda Thomas' Obser
 ---
 
 {{< notice >}}
-Our newest paper, *Seismic evidence of the transition from debris flow to hyperconcentrated flow at Mount Rainier, USA*, is out in SRL! <a href="/papers/Biegel_2026_SRL.pdf" target="_blank" title="Download PDF"> 
-  <img src="/images/pdf.svg" alt="PDF" width="18" style="vertical-align:text-bottom; margin-left:0.3em;">
-</a>
+Interested in our research? I am recruiting graduate students. Email Katie for open opportunities. <a href="mailto:kmbiegel@ucdavis.edu"><i class="fas fa-envelope"></i></a>
 {{< /notice >}}
-
 
 # Natural Hazard Science for a Changing World.
 
@@ -17,6 +14,8 @@ Our newest paper, *Seismic evidence of the transition from debris flow to hyperc
     alt="Environmental Seismology at Mt. St. Helens"
 	caption="Collecting seismic nodes on the North Face of Mt. St. Helens, Washington State, USA."
 >}}
+
+# 
 
 <p style="font-size:1.25rem;">
 We use seismology tools and methods to study active processes on the Earth's surface and are currently focused on mass movements and other slope hazards. We are currently housed in the 
@@ -39,10 +38,10 @@ at the University of Calgary. <b>I am recruiting graduate students to start in F
 - Rockfall, Retreating Permafrost, and Climate-related Slope Weathering in the Canadian Arctic
 - Earthquakes, Aftershocks, and Earthquake-Triggered Hazards in Yukon and Alaska
 
-<!-- -# News
+<!---# News
 
 - New paper in *GRL*
-- Recruiting graduate students  -->
+- Recruiting graduate students -->
 
 # Contact
 
